@@ -2,5 +2,5 @@ Welcome to the ncurserpg2 wiki!
 
 # File format for map
 
-&ltEntityName&gt;&ltxpos&gt,&ltypos&gt;&ltimage&gt;&ltcolor&gt;
-&ltfunction pointer1>,&ltfunction pointer2&gt...,&ltfunction pointern&gt;
+&lt EntityName&gt;&lt xpos&gt,&lt ypos&gt;&lt image&gt;&lt color&gt;
+&lt function pointer1>,&lt function pointer2&gt...,&lt function pointern&gt;
