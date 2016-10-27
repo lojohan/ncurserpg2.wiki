@@ -3,7 +3,7 @@ Welcome to the ncurserpg2 wiki!
 # File format for map
 
 &lt;EntityName&gt;;&lt;xpos&gt;,&lt;ypos&gt;;&lt;image&gt;;&lt;color&gt;;
-&lt;function pointer1>,&lt;function pointer2&gt;,...,&lt;function pointern&gt;;
+&lt;colfunction pointer1>,&lt;colfunction pointer2&gt;,...,&lt;colfunction pointern&gt;;&lt;;movfunction pointer1>,&lt;movfunction pointer2&gt;,...,&lt;movfunction pointern&gt;;
 
 ## Possible values of EntityName
 
