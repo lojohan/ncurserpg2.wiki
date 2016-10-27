@@ -6,3 +6,6 @@ Welcome to the ncurserpg2 wiki!
 &lt;function pointer1>,&lt;function pointer2&gt;,...,&lt;function pointern&gt;;
 
 ## Possible values of EntityName
+
+1 Tile
+2 Player
