@@ -4,3 +4,5 @@ Welcome to the ncurserpg2 wiki!
 
 &lt;EntityName&gt;;&lt;xpos&gt;,&lt;ypos&gt;;&lt;image&gt;;&lt;color&gt;;
 &lt;function pointer1>,&lt;function pointer2&gt;,...,&lt;function pointern&gt;;
+
+## Possible values of EntityName
