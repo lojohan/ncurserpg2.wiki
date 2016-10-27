@@ -9,3 +9,10 @@ Welcome to the ncurserpg2 wiki!
 
 1. Tile
 1. Player
+
+## Possible values of image
+image should be written as a number. Doing so will produce the following results: 
+
+2. &#;
+2.
+2.
