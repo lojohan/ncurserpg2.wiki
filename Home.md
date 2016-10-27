@@ -7,5 +7,5 @@ Welcome to the ncurserpg2 wiki!
 
 ## Possible values of EntityName
 
-1 Tile
-2 Player
+1. Tile
+1. Player
