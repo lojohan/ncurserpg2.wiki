@@ -13,6 +13,6 @@ Welcome to the ncurserpg2 wiki!
 ## Possible values of image
 image should be written as a number. Doing so will produce the following results: 
 
-2.
-2.
-2.
+2. Lorem Ipsum
+2. Lorem Ipsum
+2. Lorem Ipsum
