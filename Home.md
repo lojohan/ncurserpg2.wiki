@@ -1,3 +1,3 @@
 Welcome to the ncurserpg2 wiki!
 
-Hello.
+# File format for map
